@@ -15,6 +15,7 @@
 | **WINDOWS-ROUTINE.md** | ⚡ AKTIVIEREN wenn André sagt "bin am PC" |
 | **DATEINAME-ROUTINE.md** | index(1).html-Problem & Prefix-Kollisionen |
 | **BATCH-ROUTINE.md** | Änderungen sammeln, EIN Push statt sieben |
+| **KUNDEN-ROUTINE.md** | Anfrage, Angebot, Bestellung, Übergabe an Sam (mit Excel-Vorlage) |
 
 ## Eiserne Regeln (gelten immer)
 

@@ -1,5 +1,7 @@
 # tools — Routinen für alle Projekte
 
+**SUPER-REGEL.md steht über allem. Zuerst lesen.**
+
 **Regel Nr. 1: Jeder Claude/KI-Agent liest dieses Repo BEVOR ein neues Projekt startet.**
 
 ## Routinen-Übersicht

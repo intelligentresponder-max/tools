@@ -18,6 +18,7 @@
 | **DATEINAME-ROUTINE.md** | index(1).html-Problem & Prefix-Kollisionen |
 | **BATCH-ROUTINE.md** | Änderungen sammeln, EIN Push statt sieben |
 | **KUNDEN-ROUTINE.md** | Anfrage, Angebot, Bestellung, Übergabe an Sam (mit Excel-Vorlage) |
+| **.claude/skills/repo-rundflug/** | Alle Repos auf offene Passwörter, Platzhalter und tote Links prüfen. Der Bericht bleibt privat |
 
 ## Eiserne Regeln (gelten immer)
 

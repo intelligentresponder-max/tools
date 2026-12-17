@@ -18,6 +18,7 @@
 | **DATEINAME-ROUTINE.md** | index(1).html-Problem & Prefix-Kollisionen |
 | **BATCH-ROUTINE.md** | Änderungen sammeln, EIN Push statt sieben |
 | **KUNDEN-ROUTINE.md** | Anfrage, Angebot, Bestellung, Übergabe an Sam (mit Excel-Vorlage) |
+| **.claude/skills/glossar-check/** | Begriffe, Fakten und Versprechen in Texten prüfen, Datei für DeepL bauen. Original des Skills; Änderungen hier machen, dann in die anderen Repos übertragen |
 
 ## Eiserne Regeln (gelten immer)
 

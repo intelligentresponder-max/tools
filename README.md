@@ -19,6 +19,7 @@
 | **BATCH-ROUTINE.md** | Änderungen sammeln, EIN Push statt sieben |
 | **KUNDEN-ROUTINE.md** | Anfrage, Angebot, Bestellung, Übergabe an Sam (mit Excel-Vorlage) |
 | **.claude/skills/repo-rundflug/** | Alle Repos auf offene Passwörter, Platzhalter und tote Links prüfen. Der Bericht bleibt privat |
+| **.claude/skills/glossar-check/** | Begriffe, Fakten und Versprechen in Texten prüfen, Datei für DeepL bauen. Original des Skills; Änderungen hier machen, dann in die anderen Repos übertragen |
 
 ## Eiserne Regeln (gelten immer)
 
